@@ -1,14 +1,14 @@
 {
   "version": "0.1.0",
   "notes": "AI Deck OTA 2026-12-28",
-  "pub_date": "2026-12-28T07:22:07Z",
+  "pub_date": "2026-12-28T07:23:52Z",
   "platforms": {
     "darwin-aarch64": {
       "version": "0.1.0",
       "notes": "AI Deck OTA 2026-12-28",
-      "pub_date": "2026-12-28T07:22:07Z",
+      "pub_date": "2026-12-28T07:23:52Z",
       "url": "https://github.com/mailforyourobot/ai-deck-release/releases/download/v0.1.0/AI%20Deck_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTL3Nvc0puaWt0M1EyRDB1emFVODcvTTBJa0JoTUFnb0QySjhmK05udjlLeVJFb0N0ZENkL0JxK0FJaFJ0eUM1ZCs0b09QUTNkWWk5c093c2VZMFJJNlN1Y2xLSTM1amdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQyNTE5CWZpbGU6QUkgRGVjay5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAKK1pOVTFqZjROUW1NRlR6R1QxdzJTS3hZNkgzSDB4bkRGUU9mSGVPK3kvc0VoWjBHSUR3TGJ1QmhldG1BK0dRRHQrb2IrT0MrbUtJS0F3UmttR0h1QkE9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTL3Nvc0puaWt0M1pQYnl0UlVhNlBjVTd2NERQK2xzTThVaS9nM1ZZZlhjSDNtOUFoNWFlcHVxZTVqMVkrWWZFak1mZk5nT2NidklPK2YvWVgyUVJheEplWVAwUkV3Z2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQyNjI2CWZpbGU6QUkgRGVjay5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAKMmhWS0tGNW8yVExhZEZwOFdPR1R0anlxNkJJb0p6NUdaRTNzNnJCQ0FKL2NBTTBTekpBRkxSbmowU1kvUDBaYVR2UWtSN3NOSG1DSzhESUxFVnNaQUE9PQo="
     }
   }
 }
